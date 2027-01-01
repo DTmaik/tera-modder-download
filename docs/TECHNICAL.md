@@ -269,11 +269,18 @@ Phoenix holds its connection to the server in a program of its own, Noctenium. A
 Phoenix Bridge (`noctenium/phoenix-bridge.js`), and asks Tera Modder about the packets that mods want to see. On every
 start Tera Modder puts the script into the game's `Binaries\noctenium\` folder and an entry for it into
 `Binaries\bunfig.toml`; other `preload` entries there stay, except the bridge of another toolbox. No other toolbox is
-needed. The game folder is set once: while Phoenix runs, Home offers "Set up" (then start Phoenix again); or Settings →
-"Game folder (Binaries)", or:
+needed.
+
+The game has to be set up once. Tera Modder finds its folder in Windows' list of installed programs (`InstallLocation`
+of the launcher), or by the running game, and the window asks before it writes anything there. It asks at most once when
+it finds the game and once more when the game runs (`gui.phoenixLater`); after that, Home offers "Set up" while the game
+runs. Choosing Phoenix on Home asks too. If the game already runs, it has to be started again. A game that was set up by
+a Tera Modder in another folder is used without asking. The folder can also be set under Settings → "Phoenix folder
+(Binaries)", or with:
 
 ```powershell
-tera-modder phoenix install --game "<Phoenix>\Binaries"   # remembers the folder; later starts update the script
+tera-modder phoenix install                 # or with --game "<Phoenix>\Binaries"; later starts update the script
+tera-modder phoenix uninstall               # takes it out again; the window asks the next time it starts
 tera-modder run
 ```
 
@@ -309,7 +316,7 @@ the bridge does not connect, restart the game once: Noctenium reads the script o
 | `divert` | on, port 39745 | `dir` (WinDivert files), `listenPort`, `targets` (`name`, `address`, `profile`, `process`, `viaRoutingTool`); only with `targets`, needs admin |
 | `divert.chain` | on, port 39746 | `via` (routing tools), `upstreamAs` (name the helper runs as; empty: connect directly); also without `targets` |
 | `jsMods` | on | `node`, `folders` (per profile, default `mods/<profile>`), `dataCenter` (per profile, default `data/<profile>/datacenter.json.gz`), `publisher`, `language`, `autoUpdate`, `checkCertificates`, `devMode` |
-| `gui` | | the window: `language`, `theme`, `autostart`, `adminAtStart`, `checkVersion`, `tray`, `logTimes`, `cleanLog`, `debugLog` |
+| `gui` | | the window: `language`, `theme`, `autostart`, `adminAtStart`, `checkVersion`, `tray`, `logTimes`, `cleanLog`, `debugLog`, `phoenixLater` |
 | `mods.packet-logger` | off | logs every packet to `logs/packets.log`, decoded; `filter` = list of packet names |
 
 ## JavaScript mods (Tera Toolbox mods)

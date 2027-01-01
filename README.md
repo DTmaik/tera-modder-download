@@ -7,11 +7,7 @@ Phoenix.
 
 ## Video
 
-
-
 https://github.com/user-attachments/assets/df929d5f-4fed-4f16-8b09-6f0e88bab908
-
-
 
 The video starts muted, so turn the sound on in the player. It's also [on YouTube](https://www.youtube.com/watch?v=XfVY5w2Oqwg) in full quality.
 
@@ -75,12 +71,13 @@ game.
 |---|---|---|
 | P31 | nothing | yes, on OSTO |
 | P115 (OSTO) | nothing | yes |
-| Phoenix | once: start Phoenix, press **Set up** on Home, start Phoenix again | yes |
+| Phoenix | once: press **Set up** when Tera Modder asks | yes |
 | P46 | nothing | not yet (made for Play Tera) |
 | P33 | nothing | not yet |
 | P100 (other servers) | nothing | yes, on one server |
 
-Phoenix uses the P100 mods, so choose P100 for it.
+Tera Modder finds Phoenix on your computer and asks if you want to use your mods there. If it doesn't ask, start Phoenix
+while Tera Modder is open, or choose Phoenix on Home. Phoenix uses the P100 mods, so you find them under P100.
 
 If Tera Modder doesn't react to your game, you can enter its server by hand. The
 [technical guide](docs/TECHNICAL.md#getting-the-games-traffic-to-tera-modder) says how.
